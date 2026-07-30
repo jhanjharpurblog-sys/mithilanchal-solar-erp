@@ -1,0 +1,6 @@
+{
+  "name": "Mithilanchal Solar ERP",
+  "description": "Windows Desktop-style Accounting & Billing Application for Mithilanchal Solar Power Solutions",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
